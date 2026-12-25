@@ -10,29 +10,61 @@ topics:
   - CKAN
 columns:
   - name: portal_id
-    title: カタログID
-    description: カタログID
+    title:
+      ja: カタログID
+      en: Catalog ID
+    description:
+      ja: カタログID
+      en: Catalog ID
   - name: title
-    title: カタログ名
+    title:
+      ja: カタログ名
+      en: Catalog name
   - name: operator
-    title: 運営者
+    title:
+      ja: 運営者
+      en: Operator
   - name: site_url
-    title: サイトURL
+    title:
+      ja: サイトURL
+      en: Site URL
   - name: api_base
-    title: API のベースURL
+    title:
+      ja: API のベースURL
+      en: API base URL
   - name: catalog_type
-    title: カタログの種別
-    description: ckan など
+    title:
+      ja: カタログの種別
+      en: Catalog type
+    description:
+      ja: ckan など
+      en: ckan and others
   - name: organization_count
-    title: 登録組織数
+    title:
+      ja: 登録組織数
+      en: Number of registered organizations
   - name: lg_organization_count
-    title: うち団体コードを持つ組織数
-    description: measurement の対象になった組織の数
+    title:
+      ja: うち団体コードを持つ組織数
+      en: Of which organizations with a local government code
+    description:
+      ja: measurement の対象になった組織の数
+      en: Number of organizations covered by measurement
   - name: non_lg_organizations
-    title: 団体コードを持たない組織
-    description: セミコロン区切り
+    title:
+      ja: 団体コードを持たない組織
+      en: Organizations without a local government code
+    description:
+      ja: セミコロン区切り
+      en: Semicolon-separated
   - name: status
-    title: 観測の結果
-    description: measured または failed:<理由>
+    title:
+      ja: 観測の結果
+      en: Observation result
+    description:
+      ja: measured または failed:<理由>
+      en: measured or failed:<理由> (reason)
   - name: measured_on
-    title: 観測日
+    title:
+      ja: 観測日
+      en: Observation date

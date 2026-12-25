@@ -15,34 +15,70 @@ sources:
   - municipal-standard-data-set-test
 columns:
   - name: lg_code
-    title: 全国地方公共団体コード
-    description: 6桁（検査数字付き）。カタログの organization 名から取得
+    title:
+      ja: 全国地方公共団体コード
+      en: Local government code
+    description:
+      ja: 6桁（検査数字付き）。カタログの organization 名から取得
+      en: 6 digits (with check digit). Obtained from the organization name in the catalog
     entity: city
   - name: lg_code_5
-    title: 全国地方公共団体コード（5桁）
-    description: 検査数字を除いた先頭5桁
+    title:
+      ja: 全国地方公共団体コード（5桁）
+      en: Local government code (5 digits)
+    description:
+      ja: 検査数字を除いた先頭5桁
+      en: First 5 digits excluding the check digit
     entity: city
   - name: prefecture_code
-    title: 都道府県コード
-    description: 団体コードの先頭2桁
+    title:
+      ja: 都道府県コード
+      en: Prefecture code
+    description:
+      ja: 団体コードの先頭2桁
+      en: First 2 digits of the local government code
     entity: prefecture
   - name: item_no
-    title: 項目番号
-    description: 自治体標準オープンデータセット一覧の1〜31
+    title:
+      ja: 項目番号
+      en: Item number
+    description:
+      ja: 自治体標準オープンデータセット一覧の1〜31
+      en: 1 to 31 in 自治体標準オープンデータセット (the list of standard open datasets for local governments)
   - name: item_key
-    title: 項目キー
+    title:
+      ja: 項目キー
+      en: Item key
   - name: item_label
-    title: 項目名
+    title:
+      ja: 項目名
+      en: Item name
   - name: definition_book
-    title: データ項目定義書
-    description: A〜H。策定省庁がデジタル庁以外の項目は E〜H
+    title:
+      ja: データ項目定義書
+      en: Data item definition document
+    description:
+      ja: A〜H。策定省庁がデジタル庁以外の項目は E〜H
+      en: A to H. Items formulated by ministries or agencies other than the Digital Agency are E to H
   - name: is_published
-    title: 公開しているか
-    description: 観測時点でタイトル一致のデータセットが1件以上あれば true
+    title:
+      ja: 公開しているか
+      en: Whether published
+    description:
+      ja: 観測時点でタイトル一致のデータセットが1件以上あれば true
+      en: true if there is at least 1 dataset with a matching title at the time of observation
   - name: dataset_count
-    title: 一致したデータセット数
-    description: 検索語をまたぐ重複計上を避けるため、語ごとの件数の最大値
+    title:
+      ja: 一致したデータセット数
+      en: Number of matching datasets
+    description:
+      ja: 検索語をまたぐ重複計上を避けるため、語ごとの件数の最大値
+      en: Maximum of the per-term counts, to avoid double counting across search terms
   - name: portal_id
-    title: 観測したカタログ
+    title:
+      ja: 観測したカタログ
+      en: Observed catalog
   - name: measured_on
-    title: 観測日
+    title:
+      ja: 観測日
+      en: Observation date

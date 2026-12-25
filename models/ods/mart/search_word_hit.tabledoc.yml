@@ -9,21 +9,43 @@ topics:
   - 判定根拠
 columns:
   - name: portal_id
-    title: カタログID
+    title:
+      ja: カタログID
+      en: Catalog ID
   - name: item_no
-    title: 項目番号
+    title:
+      ja: 項目番号
+      en: Item number
   - name: item_key
-    title: 項目キー
+    title:
+      ja: 項目キー
+      en: Item key
   - name: item_label
-    title: 項目名
+    title:
+      ja: 項目名
+      en: Item name
   - name: search_word
-    title: 検索語
-    description: 検索語
+    title:
+      ja: 検索語
+      en: Search term
+    description:
+      ja: 検索語
+      en: Search term
   - name: dataset_count
-    title: タイトル一致したデータセット数
-    description: カタログ全体での件数。団体数ではない
+    title:
+      ja: タイトル一致したデータセット数
+      en: Number of datasets with a title match
+    description:
+      ja: カタログ全体での件数。団体数ではない
+      en: Number of hits in the whole catalog. Not the number of organizations
   - name: status
-    title: 観測の結果
-    description: ok または failed
+    title:
+      ja: 観測の結果
+      en: Observation result
+    description:
+      ja: ok または failed
+      en: ok or failed
   - name: measured_on
-    title: 観測日
+    title:
+      ja: 観測日
+      en: Observation date

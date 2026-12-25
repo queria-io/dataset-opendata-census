@@ -12,16 +12,32 @@ sources:
   - municipal-standard-data-set-test
 columns:
   - name: item_no
-    title: 項目番号
-    description: 自治体標準オープンデータセット一覧の1〜31
+    title:
+      ja: 項目番号
+      en: Item number
+    description:
+      ja: 自治体標準オープンデータセット一覧の1〜31
+      en: 1 to 31 in 自治体標準オープンデータセット (the list of standard open datasets for local governments)
   - name: item_key
-    title: 項目キー
-    description: 項目キー
+    title:
+      ja: 項目キー
+      en: Item key
+    description:
+      ja: 項目キー
+      en: Item key
   - name: item_label
-    title: 項目名
+    title:
+      ja: 項目名
+      en: Item name
   - name: definition_book
-    title: データ項目定義書
+    title:
+      ja: データ項目定義書
+      en: Data item definition document
     description: A〜H
   - name: search_words
-    title: 判定に使った検索語
-    description: セミコロン区切り。いずれか1つでもタイトルに一致すれば公開と判定する
+    title:
+      ja: 判定に使った検索語
+      en: Search words used for the determination
+    description:
+      ja: セミコロン区切り。いずれか1つでもタイトルに一致すれば公開と判定する
+      en: Semicolon-separated. An item is judged as published if any one of them matches a title
