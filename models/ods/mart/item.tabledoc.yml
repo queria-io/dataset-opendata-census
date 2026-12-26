@@ -1,5 +1,7 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 自治体標準オープンデータセットの項目
+title:
+  ja: 自治体標準オープンデータセットの項目
+  en: Items of the Standard Open Dataset for Local Governments
 description: |-
   自治体標準オープンデータセットの 31 項目の定義と、公開状況の判定に使った検索語です。1 行が 1 項目です。
 

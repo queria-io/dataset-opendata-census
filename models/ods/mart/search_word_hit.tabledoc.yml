@@ -1,5 +1,7 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 検索語ごとのヒット数
+title:
+  ja: 検索語ごとのヒット数
+  en: Hits by search term
 description: |-
   カタログ × 項目 × 検索語ごとのヒット数で、measurement の判定の根拠です。
 
