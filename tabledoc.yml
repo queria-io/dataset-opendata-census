@@ -9,13 +9,22 @@ description: |-
   出典：各カタログの CKAN API を Queria が観測して作成。
 image: cover.png
 topics:
-  - オープンデータ
-  - 自治体標準オープンデータセット
-  - 公開状況
-  - デジタル庁
-  - 自治体
-  - CKAN
-  - オープンデータカタログ
+  ja:
+    - オープンデータ
+    - 自治体標準オープンデータセット
+    - 公開状況
+    - デジタル庁
+    - 自治体
+    - CKAN
+    - オープンデータカタログ
+  en:
+    - open data
+    - standard municipal open datasets
+    - publication status
+    - Digital Agency
+    - local governments
+    - CKAN
+    - open data catalogs
 language: ja
 licenses:
   - CC-BY-4.0
