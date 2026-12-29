@@ -1,3 +1,4 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: ods.raw_portal
 description: 観測対象カタログの生データ。全列 VARCHAR。
 hidden: true
